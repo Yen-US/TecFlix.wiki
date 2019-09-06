@@ -23,7 +23,7 @@ ver el uso de memoria en ambos modos
 
 ## Tareas basadas en Historias de usuario
 ### #1:
-	* cargar un archivo csv con la información de las películas
+* cargar un archivo csv con la información de las películas
 	* mostrar la información en pantalla
 ### #2:
 	* tomar del archivo csv el URL de IMBD de la pelicula y tomar el trailer
