@@ -2,4 +2,4 @@
 
 # **TecFlix**
 
-*TecFlix es una aplicación para visualizar metadata y trailers de películas o series de televisión, en la cual podremos visualizar información importante de cualquier pelicula o serie, ademas de consultar su trailer, todo esto acompañado de su poster oficial.
+**TecFlix es una aplicación para visualizar metadata y trailers de películas o series de televisión, en la cual podremos visualizar información importante de cualquier pelicula o serie, ademas de consultar su trailer, todo esto acompañado de su poster oficial.
