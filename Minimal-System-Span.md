@@ -1,1 +1,1 @@
-![](https://miro.com/5205ad1f-e87d-42fe-b7ff-48a53f98b5e5)
+![](https://drive.google.com/file/d/1dHVIvTNm9Jsn7SH9gl_7QC3oKOYa69Qf/view)
