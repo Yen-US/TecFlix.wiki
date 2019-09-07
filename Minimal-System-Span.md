@@ -1,0 +1,1 @@
+![](file:///home/yenus/Descargas/My%20First%20Board.jpg)
