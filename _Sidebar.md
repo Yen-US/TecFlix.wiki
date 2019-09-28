@@ -6,3 +6,5 @@
 * [Minimal System Span](https://github.com/yenus210/TecFlix/wiki/Minimal-System-Span)
 * [Modelo de Dominio](https://github.com/yenus210/TecFlix/wiki/Modelo-de-Dominio-TecFlix)
 * [Diagrama de Clases](https://github.com/yenus210/TecFlix/wiki/Diagrama-de-Clases-TecFlix)
+* [Estructuras de Datos](https://github.com/yenus210/TecFlix/wiki/Descripci%C3%B3n-del-c%C3%B3digo#descripci%C3%B3n-de-las-estructuras-de-datos-desarrolladas)
+* [Algoritmos](https://github.com/yenus210/TecFlix/wiki/Descripci%C3%B3n-del-c%C3%B3digo#descripci%C3%B3n-detallada-de-los-algoritmos-desarrollados)
