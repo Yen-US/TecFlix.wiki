@@ -4,3 +4,5 @@
 * [Tareas basadas en Historias de Usuario](https://github.com/yenus210/TecFlix/wiki/Historias-de-Usuario#tareas-basadas-en-historias-de-usuario)
 * [Plan de Iteraciones](https://github.com/yenus210/TecFlix/wiki/Plan-de-Iteraciones)
 * [Minimal System Span](https://github.com/yenus210/TecFlix/wiki/Minimal-System-Span)
+* [Modelo de Dominio](https://github.com/yenus210/TecFlix/wiki/Modelo-de-Dominio-TecFlix)
+* [Diagrama de Clases](https://github.com/yenus210/TecFlix/wiki/Diagrama-de-Clases-TecFlix)
