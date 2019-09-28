@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/yenus210/TecFlix/master/Documentaci%C3%B3n/Modelo%20de%20Dominio%20TecFlix.jpeg)
