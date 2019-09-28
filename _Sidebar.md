@@ -2,4 +2,5 @@
 * [Features](https://github.com/yenus210/TecFlix/wiki/Features)
 * [Historias de Usuario](https://github.com/yenus210/TecFlix/wiki/Historias-de-Usuario#historias-de-usuario)
 * [Tareas basadas en Historias de Usuario](https://github.com/yenus210/TecFlix/wiki/Historias-de-Usuario#tareas-basadas-en-historias-de-usuario)
+* [Plan de Iteraciones](https://github.com/yenus210/TecFlix/wiki/Plan-de-Iteraciones)
 * [Minimal System Span](https://github.com/yenus210/TecFlix/wiki/Minimal-System-Span)
